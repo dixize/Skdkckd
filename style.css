@@ -1,0 +1,92 @@
+:root {
+    --rt-blue: #001a4d;
+    --rt-orange: #ff4f12;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+
+/* Главная страница с картинкой */
+.main-screen {
+    height: 100vh;
+    background: url('main-bg.png') no-repeat center center/cover; /* Твоя синяя картинка */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+}
+
+.overlay {
+    position: absolute; width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(0,26,77,0.7) 0%, rgba(0,0,0,0.9) 100%);
+}
+
+.hero-content { z-index: 10; width: 90%; max-width: 1200px; }
+
+.main-logo { width: 180px; margin-bottom: 20px; }
+
+h1 { font-size: 2.5rem; letter-spacing: 2px; margin-bottom: 50px; text-transform: uppercase; }
+
+/* Сетка кнопок */
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.nav-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 30px 15px;
+    border-radius: 15px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nav-card:hover {
+    background: var(--rt-orange);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 79, 18, 0.3);
+}
+
+.num { font-size: 2rem; font-weight: bold; opacity: 0.5; margin-bottom: 10px; }
+
+/* Секция ТЕРРА */
+.terra-section { padding: 80px 20px; background: #f4f7f9; }
+.container { max-width: 1100px; margin: 0 auto; }
+.terra-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 40px; }
+.terra-item { background: white; padding: 30px; border-radius: 10px; border-bottom: 4px solid var(--rt-orange); }
+
+/* Модальное окно */
+.modal {
+    display: none; position: fixed; z-index: 1000; left: 0; top: 0;
+    width: 100%; height: 100%; background: rgba(0,0,0,0.9); overflow-y: auto;
+}
+
+.modal-content {
+    background: white; margin: 2% auto; width: 90%; max-width: 1100px;
+    border-radius: 15px; padding: 40px; color: #333; position: relative;
+}
+
+.close-btn {
+    position: sticky; top: 0; background: var(--rt-blue); color: white;
+    padding: 10px 20px; border-radius: 5px; cursor: pointer; float: right;
+}
+
+/* Логотипы подрядчиков */
+.logos-flex { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 30px; }
+.partner-logo { max-height: 50px; max-width: 120px; object-fit: contain; }
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    h1 { font-size: 1.5rem; }
+    .terra-grid { grid-template-columns: 1fr; }
+    .partner-logo { max-height: 35px; max-width: 90px; }
+}
