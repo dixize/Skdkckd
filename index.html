@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ростелеком Терра | Отраслевые решения</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="main-screen">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <img src="logo-rt.png" alt="Ростелеком Бизнес" class="main-logo"> <h1>Отраслевые решения ПАО «РОСТЕЛЕКОМ»</h1>
+            
+            <div class="button-container">
+                <button class="nav-card" onclick="openSlide(1)">
+                    <span class="num">01</span>
+                    <span class="txt">Роботизация производства</span>
+                </button>
+                <button class="nav-card" onclick="openSlide(2)">
+                    <span class="num">02</span>
+                    <span class="txt">Контроль качества</span>
+                </button>
+                <button class="nav-card" onclick="openSlide(3)">
+                    <span class="num">03</span>
+                    <span class="txt">Средства охраны</span>
+                </button>
+                <button class="nav-card" onclick="openSlide(4)">
+                    <span class="num">04</span>
+                    <span class="txt">Экомониторинг</span>
+                </button>
+                <button class="nav-card" onclick="openSlide(5)">
+                    <span class="num">05</span>
+                    <span class="txt">Тех. оборудование</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="terra-section">
+        <div class="container">
+            <h2>Проектный офис «Терра»</h2>
+            <div class="terra-grid">
+                <div class="terra-item">
+                    <h3>Комплексный подход</h3>
+                    <p>От аудита предприятия до внедрения тяжелых ИТ-решений и сервисного обслуживания.</p>
+                </div>
+                <div class="terra-item">
+                    <h3>Импортозамещение</h3>
+                    <p>Приоритет на российское ПО и оборудование в рамках национальных проектов.</p>
+                </div>
+                <div class="terra-item">
+                    <h3>Масштабируемость</h3>
+                    <p>Решения работают одинаково эффективно как на малых заводах, так и на госкорпорациях.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="slideModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeSlide()">&times; ВЕРНУТЬСЯ</span>
+            <div id="slideData"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
